@@ -5,7 +5,7 @@
     <title>PHP Bookstore</title>
 </head>
 <body>
-    <h1>BOOKSTORE</h1>
+    <h1>BOOKSTORE123</h1>
     <h2>Danh sach sach</h2>
 
     <?php
